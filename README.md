@@ -9,7 +9,10 @@
 The Bikeshare-Skript analyzes data of shared bikes. You can prefilter cities, months and/or days.
 
 ### Files used
-Include the files used
+The following file is used:
+- bikeshar-py
+
+Additional used files are the not public data files stored as csv.
 
 ### Credits
 It's important to give proper credit. Add links to any repo that inspired you or blogposts you consulted.
