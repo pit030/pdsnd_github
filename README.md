@@ -6,7 +6,7 @@
 ### Bikeshare
 
 ### Description
-Describe what your project is about and what it does
+The Bikeshare-Skript analyzes data of shared bikes. You can prefilter cities, months and/or days.
 
 ### Files used
 Include the files used
