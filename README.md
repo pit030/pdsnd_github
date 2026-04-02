@@ -15,5 +15,5 @@ The following file is used:
 Additional used files are the not public data files stored as csv.
 
 ### Credits
-It's important to give proper credit. Add links to any repo that inspired you or blogposts you consulted.
+The project is the final project of the Udacity course "Introduction to Python"
 
