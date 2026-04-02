@@ -10,7 +10,7 @@ The Bikeshare-Skript analyzes data of shared bikes. You can prefilter cities, mo
 
 ### Files used
 The following file is used:
-- bikeshar-py
+- bikeshare.py
 
 Additional used files are the not public data files stored as csv.
 
