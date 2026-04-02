@@ -6,6 +6,7 @@ import numpy as np
 # Analyze your bikeshare data #
 ###############################
 
+# This data is not included in the Git-Repo. Eventually you have to change the CITY_DATA.
 CITY_DATA = { 'chicago': 'chicago.csv',
               'new york city': 'new_york_city.csv',
               'washington': 'washington.csv' }
